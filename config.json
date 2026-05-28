@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "routerconnect",
+        "uuid": 16839948,
+        "checksum": "hm7vt9"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": true,
+        "mode": "production"
+    }
+}
