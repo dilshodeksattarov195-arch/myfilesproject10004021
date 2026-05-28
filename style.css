@@ -1,0 +1,9 @@
+body { background: #ea4260; margin: 0; font-family: sans-serif; }
+.cloud-dashboard { padding: 13px; display: flex; }
+.block-email-0 { color: #c8d6b5; font-size: 15px; margin-bottom: 5px; }
+.block-email-1 { color: #cdc3cb; font-size: 20px; margin-bottom: 5px; }
+.block-sms-2 { color: #90a62; font-size: 20px; margin-bottom: 5px; }
+.block-cluster-3 { color: #8562d5; font-size: 16px; margin-bottom: 5px; }
+.block-session-4 { color: #cd7d7b; font-size: 16px; margin-bottom: 5px; }
+.block-router-5 { color: #12594b; font-size: 21px; margin-bottom: 5px; }
+.block-cluster-6 { color: #ad66; font-size: 15px; margin-bottom: 5px; }
